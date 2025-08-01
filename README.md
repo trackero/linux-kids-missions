@@ -1,31 +1,32 @@
-# Linux Missions for Kids
+# Linux Missions for Kids 👩‍💻👦
 
-A 5-part terminal-based learning program to introduce kids to Linux fundamentals using repurposed hardware.
+Turn your old hardware into a Linux-powered learning lab for kids!  
+This 5-part mission series helps children learn real terminal skills — safely and hands-on.
 
-## Missions Overview
+## 🔍 What's Included
 
-Each mission introduces key Linux concepts, including:
+| Mission | Focus | Skills Taught |
+|--------|-------|---------------|
+| 1 | Terminal Basics | `pwd`, `cd`, `mkdir`, `touch`, `nano` |
+| 2 | Hidden Files & Structure | `ls -a`, `mv`, `cp`, `chmod` |
+| 3 | Scripting | `bash`, `$USER`, `read`, `chmod +x` |
+| 4 | Text Analysis | `grep`, `find`, `wc`, `uniq`, `sort` |
+| 5 | Memory Upgrade | `free`, `dmidecode`, shutdown, reboot |
 
-1. **Mission 1** – Terminal basics, navigation, file creation
-2. **Mission 2** – Hidden files, file structure, file protection
-3. **Mission 3** – Writing and executing simple bash scripts
-4. **Mission 4** – Searching, filtering, and log analysis
-5. **Mission 5** – Checking system memory and performing a real hardware RAM upgrade
+Each mission is a `.txt` file that appears at login. Kids complete tasks and submit `.tar.gz` reports for instructor review.
 
-## Instructions for Instructors / Parents
+## 🧑‍🏫 Instructor Guide
 
-- **Prerequisites**: Some basic Linux command line experience is recommended.
-- Create user accounts for each child with restricted sudo rights.
-- Deploy each mission using the corresponding `deploy_missionX.sh` script from an admin account.
-- Missions appear at terminal login by modifying each user’s `.bashrc` file.
+### Prerequisites:
+- Ubuntu 25.04 or compatible distro
+- Some Linux command line experience (intermediate level)
+- Child accounts created (non-sudo, with controlled sudo access for specific tools)
 
-## Caveats
+### Deploy Missions:
 
-- Designed for Ubuntu 25.04 but adaptable to other distros.
-- Limited sudo permissions may be needed for some tasks (e.g., shutdown, dmidecode).
-
-For details, support, and updates, visit:
-- GitHub: [your-link]
-- Website: [your-link]
-
----
+1. Log in as your admin account
+2. Copy mission script (e.g., `deploy_mission2.sh`)
+3. Run it:
+```bash
+chmod +x deploy_mission2.sh
+./deploy_mission2.sh
